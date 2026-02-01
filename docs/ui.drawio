@@ -1,0 +1,37 @@
+<mxfile host="65bd71144e">
+    <diagram id="1CGL5zEySNnOzFgGkSb4" name="ページ1">
+        <mxGraphModel dx="576" dy="812" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+                    <mxGeometry x="70" y="120" width="370" height="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="Reversi Samurai" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="70" y="120" width="370" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="Play a game" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="195" y="220" width="95" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="previous game history" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="130" y="280" width="260" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+                    <mxGeometry x="550" y="120" width="450" height="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="Reversi Samurai" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="550" y="120" width="450" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="white turn is skipped" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="675" y="220" width="215" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="previous game history" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="652.5" y="270" width="260" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="next : black turn" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="718.75" y="510" width="127.5" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
